@@ -1,5 +1,4 @@
-<span id="tour"></span>
-
+[← back](https://github.com/QIN2DIM/hcaptcha-challenger/wiki/Usage)
 ## Install Google Chrome on Ubuntu 18.04+
 
 1. Downloading Google Chrome

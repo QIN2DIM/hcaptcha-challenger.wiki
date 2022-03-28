@@ -1,6 +1,6 @@
 ## WIKI
 
-Introduction
+### [Introduction](https://github.com/QIN2DIM/hcaptcha-challenger/wiki)
 
 Usage
 

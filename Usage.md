@@ -12,7 +12,7 @@
 
    The implementation includes downloading the `YOLOv5` object detection model and detecting `google-chrome` in the current environment.
 
-   If `google-chrome` is missing please follow the [prompts](#tour) to download the latest version of the client, if google-chrome is present you need to make sure it is up to date.
+   If `google-chrome` is missing please follow the [prompts](https://github.com/QIN2DIM/hcaptcha-challenger/wiki/Tour) to download the latest version of the client, if google-chrome is present you need to make sure it is up to date.
 
    Now you need to execute the `cd` command to access the  `src/` directory of project and execute the following command to download the project dependencies.
 

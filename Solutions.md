@@ -1,8 +1,6 @@
-You may be surprised by the lack of a `pass rate` in the following table, but if you have run the `hcaptcha-challenger` demo, you will see that it is almost impossible to fail a challenge, i.e. the `pass rates` for the various solutions provided by `hcaptcha-challenger` are almost close to THE ONE.
+> You may be surprised by the lack of a `pass rate` in the following table, but if you have run the `hcaptcha-challenger` demo, you will see that it is almost impossible to fail a challenge, i.e. the `pass rates` for the various solutions provided by `hcaptcha-challenger` are almost close to THE ONE.
 
----
-
-### YOLOv5(onnx)
+## YOLOv5(onnx)
 
 The following table shows the average solving time of the `hCAPTCHA` challenge for 30 rounds (one round for every 9 challenge images) of mixed categories processed by onnx models of different sizes.
 
@@ -15,7 +13,7 @@ The following table shows the average solving time of the `hCAPTCHA` challenge f
 |  yolov5s6   |    1.422    |   48.2   |
 |  yolov5m6   |    3.05     |   136    |
 
-### SK-IMAGE
+## SK-IMAGE
 
 The following table shows the speed statistics of solving for **specific labels** using image segmentation in the same experimental setting.
 

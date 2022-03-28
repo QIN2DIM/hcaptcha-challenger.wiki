@@ -1,5 +1,5 @@
 <div align="center">
-    <h1> hCaptcha Challenger</h1>
+    <h1>hCaptcha Challenger</h1>
     <p>🚀 Gracefully face hCaptcha challenge with Yolov5(ONNX) embedded solution.</p>
     <img src="https://img.shields.io/static/v1?message=reference&color=blue&style=for-the-badge&logo=micropython&label=python">
     <img src="https://img.shields.io/github/license/QIN2DIM/hcaptcha-challenger?style=for-the-badge">

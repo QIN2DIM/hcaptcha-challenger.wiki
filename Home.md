@@ -12,3 +12,16 @@
 </div>
 
 ![hcaptcha-challenger-demo](https://github.com/QIN2DIM/img_pool/blob/main/img/hcaptcha-challenger3.gif)
+
+## Introduction
+
+Does not rely on any Tampermonkey script.
+
+Does not use any third-party anti-captcha services.
+
+Just implement some interfaces to make `AI vs AI` possible.
+
+## Requirements
+
+- Python 3.7+
+- google-chrome

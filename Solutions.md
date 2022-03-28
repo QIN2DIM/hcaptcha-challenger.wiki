@@ -20,9 +20,9 @@ The following table shows the speed statistics of solving for **specific labels*
 - The solving time is negligible using the `rainbow` method, which is as fast as taking a dictionary value.
 - The advantage of the `base` method is that it does not rely on any external model and can perform tasks in a variety of low-configuration containers through image processing alone.
 
-|             method(SK-IMAGE)              | avg_time(ms) | size(MB) |
-| :---------------------------------------: | :----------: | :------: |
-|           vertical river (base)           |     2883     |  **/**   |
-|         vertical river (rainbow)          |    **/**     |   0.29   |
-|  airplane in the sky flying left (base)   |      30      |  **/**   |
-| airplane in the sky flying left (rainbow) |    **/**     |   0.29   |
+|                       method(SK-IMAGE)                       | avg_time(ms) | size(MB) |
+| :----------------------------------------------------------: | :----------: | :------: |
+| [vertical river (base)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/5) |     2883     |  **/**   |
+| [vertical river (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/12) |    **/**     |   0.29   |
+| [airplane in the sky flying left (base)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/9) |      30      |  **/**   |
+| [airplane in the sky flying left (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/12) |    **/**     |   0.29   |

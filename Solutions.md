@@ -24,9 +24,9 @@ The following table shows the speed statistics of solving for **specific labels*
 | :----------------------------------------------------------: | :----------: | :------: |
 | [vertical river (base)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/5) |     2883     |  **/**   |
 | [airplane in the sky flying left (base)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/9) |      30      |  **/**   |
-| [vertical river (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/12) |    **/**     |   0.29   |
-| [airplane in the sky flying left (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/12) |    **/**     |   0.29   |
-| [airplanes in the sky that are flying to the right (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/27) | **/** | 0.29 |
+| [vertical river (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/12) |    **/**     |   0.58   |
+| [airplane in the sky flying left (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/12) |    **/**     |   0.58   |
+| [airplanes in the sky that are flying to the right (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/27) | **/** | 0.58 |
 
 ## ResNet-18(onnx)
 |                       method(de-stylized)                       | avg_time(ms) | size(MB) |

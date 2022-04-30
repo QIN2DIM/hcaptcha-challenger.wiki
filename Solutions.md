@@ -27,3 +27,8 @@ The following table shows the speed statistics of solving for **specific labels*
 | [vertical river (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/12) |    **/**     |   0.29   |
 | [airplane in the sky flying left (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/12) |    **/**     |   0.29   |
 | [airplanes in the sky that are flying to the right (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/27) | **/** | 0.29 |
+
+## ResNet-18(onnx)
+|                       method(de-stylized)                       | avg_time(ms) | size(MB) |
+| :----------------------------------------------------------: | :----------: | :------: |
+| [elephants drawn with leaves (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/36) | **/** | 0.29 |

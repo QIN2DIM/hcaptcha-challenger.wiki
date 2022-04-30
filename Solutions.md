@@ -9,8 +9,8 @@ The following table shows the average solving time of the `hCAPTCHA` challenge f
 
 |                         model(onnx)                          | avg_time(s) | size(MB) |
 | :----------------------------------------------------------: | :---------: | :------: |
-| [yolov5n6](https://secure2.wostatic.cn/static/iSJT7eN5S1rAhTauHw5Hg9/hcaptcha-challenger3.gif?auth_key=1648483755-9cvvCPtxvozsSvE6SveDzy-0-73077214a6911ea016ebd0716dc8978c) |  **0.71**   | **12.4** |
-| [yolov5s6](https://secure2.wostatic.cn/static/4aq3p1xrNLk6ZmTLJkRAtb/hcaptcha-challenger2.gif?auth_key=1648483987-h7KU3KBGMyFqpf86Z89p7d-0-f9fec6d5b201b0a405df6a132bd94681&image_process=resize,w_1053) |    1.422    |   48.2   |
+| [yolov5n6](https://github.com/QIN2DIM/hcaptcha-challenger/wiki/Gallery#yolov5n6onnx) |  **0.71**   | **12.4** |
+| [yolov5s6](https://github.com/QIN2DIM/hcaptcha-challenger/wiki/Gallery#yolov5s6onnx) |    1.422    |   48.2   |
 |                           yolov5m6                           |    3.05     |   136    |
 
 ## SK-IMAGE

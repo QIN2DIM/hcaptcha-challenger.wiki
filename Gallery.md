@@ -27,3 +27,7 @@
 
 ![elephants drawn with leaves](https://user-images.githubusercontent.com/62018067/166126149-c2084d04-b349-4478-a4cd-84d20a1b80fb.gif)
 
+### seaplane
+
+![hcaptcha-challenge-seaplane-1](https://user-images.githubusercontent.com/62018067/166157888-7a570650-0093-4f20-872f-521f9176e83f.gif)
+

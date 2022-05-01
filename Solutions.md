@@ -7,7 +7,7 @@ The following table shows the average solving time of the `hCAPTCHA` challenge f
 - Use of the `YOLOv5n6(onnx)` embedded scheme to obtain solution speeds close to the limit.
 - Use of the `YOLOv5s6(onnx)` embedded solution, which allows for an optimal balance between stability, power consumption, and solution efficiency.
 
-|                         model(onnx)                          | avg_time(s) | size(MB) |
+|                         model(onnx)                          | avg_time(s) | model_size(MB) |
 | :----------------------------------------------------------: | :---------: | :------: |
 | [yolov5n6](https://github.com/QIN2DIM/hcaptcha-challenger/wiki/Gallery#yolov5n6onnx) |  **0.71**   | **12.4** |
 | [yolov5s6](https://github.com/QIN2DIM/hcaptcha-challenger/wiki/Gallery#yolov5s6onnx) |    1.422    |   48.2   |
@@ -29,7 +29,7 @@ The following table shows the speed statistics of solving for **specific labels*
 | [airplanes in the sky that are flying to the right (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/27) | **/** | 0.58 |
 
 ## ResNet-Minimize(onnx)
-|                       challenge                       | filter | size(MB) |
+|                       challenge                       | filter | model_size(KB) |
 | :----------------------------------------------------------: | :----------: | :------: |
-| [elephants drawn with leaves (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/36) | de-stylized | 0.29 |
-| [seaplane (base)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/37) | **/** | 0.29 |
+| [elephants drawn with leaves (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/36) | de-stylized | 294 |
+| [seaplane (base)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/37) | **/** | 294 |

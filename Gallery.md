@@ -21,7 +21,7 @@
 
 ![RightPlane (rainbow)](https://user-images.githubusercontent.com/62018067/166126126-23be3c8b-f440-44ca-a9a3-dc09a9e4d4d7.gif)
 
-## ResNet-18(onnx)
+## ResNet-Minimize(onnx)
 
 ### elephants drawn with leaves
 

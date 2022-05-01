@@ -32,4 +32,4 @@ The following table shows the speed statistics of solving for **specific labels*
 |                       challenge                       | filter | model_size(KB) |
 | :----------------------------------------------------------: | :----------: | :------: |
 | [elephants drawn with leaves (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/36) | de-stylized | 294 |
-| [seaplane (base)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/37) | **/** | 294 |
+| [seaplane (base)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/39) | **/** | 294 |

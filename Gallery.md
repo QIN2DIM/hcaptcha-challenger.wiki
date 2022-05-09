@@ -16,20 +16,20 @@
 
 ### vertical river (rainbow)
 
-<p><img width="25%" src="https://user-images.githubusercontent.com/62018067/166126109-32617567-93f9-436c-8470-a29019368c71.gif"></img></p>
+<p><img width="45%" src="https://user-images.githubusercontent.com/62018067/166126109-32617567-93f9-436c-8470-a29019368c71.gif"></img></p>
 
 
 ### RightPlane (rainbow)
 
-<p><img width="25%" src="https://user-images.githubusercontent.com/62018067/166126126-23be3c8b-f440-44ca-a9a3-dc09a9e4d4d7.gif"></img></p>
+<p><img width="45%" src="https://user-images.githubusercontent.com/62018067/166126126-23be3c8b-f440-44ca-a9a3-dc09a9e4d4d7.gif"></img></p>
 
 ## ResNet-Minimize(onnx)
 
 ### elephants drawn with leaves
 
-<p><img width="25%" src="https://user-images.githubusercontent.com/62018067/166126149-c2084d04-b349-4478-a4cd-84d20a1b80fb.gif"></img></p>
+<p><img width="45%" src="https://user-images.githubusercontent.com/62018067/166126149-c2084d04-b349-4478-a4cd-84d20a1b80fb.gif"></img></p>
 
 ### seaplane
 
-<p><img width="25%" src="https://user-images.githubusercontent.com/62018067/166157888-7a570650-0093-4f20-872f-521f9176e83f.gif"></img></p>
+<p><img width="45%" src="https://user-images.githubusercontent.com/62018067/166157888-7a570650-0093-4f20-872f-521f9176e83f.gif"></img></p>
 

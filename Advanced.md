@@ -2,7 +2,7 @@
 
    - Download `yolov5s6` by default when no parameters are specified. 
 
-   - The models that can be chosen are `yolov5n6`，`yolov5m6`，`yolov5s6`.
+   - The models that can be chosen are `yolov5n6`, `yolov5s6`, `yolov5m6`, `yolov6n`, `yolov6t`, `yolov6s`.
 
    ```bash
    # hcaptcha-challenger/src

@@ -4,3 +4,4 @@
 2. [Usage](https://github.com/QIN2DIM/hcaptcha-challenger/wiki/Usage)
 3. [Advanced](https://github.com/QIN2DIM/hcaptcha-challenger/wiki/Advanced)
 4. [Solutions](https://github.com/QIN2DIM/hcaptcha-challenger/wiki/Solutions)
+5. [Gallery](https://github.com/QIN2DIM/hcaptcha-challenger/wiki/Gallery)

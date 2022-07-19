@@ -6,7 +6,7 @@
 
    ```bash
    # hcaptcha-challenger/src
-   python main.py install --model=yolov5n6
+   python main.py install --model=yolov6t
    ```
 
    Alternatively, you can upgrade all pluggable ONNX models with the `upgrade` parameter. 
@@ -26,7 +26,7 @@
 
    ```bash
    # hcaptcha-challenger/src
-   python main.py demo --model=yolov5n6
+   python main.py demo --model=yolov6t
    ```
 
 3. Specify the challenge source.
@@ -51,4 +51,4 @@
 
    ```bash
    # hcaptcha-challenger/src
-   python main.py demo --lang=en
+   python main.py demo --lang=en  --target=discord --model=yolov6t

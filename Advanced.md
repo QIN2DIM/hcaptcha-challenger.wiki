@@ -47,7 +47,7 @@
    
 4. Specify the challenge language.
 
-   [dev] Start the challenge in the specified language and the page elements will be replaced. Currently only `zh` and `en` are supported.
+   Start the challenge in the specified language and the page elements will be replaced. Currently only `zh` and `en` are supported.
 
    ```bash
    # hcaptcha-challenger/src

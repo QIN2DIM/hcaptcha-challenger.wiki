@@ -1,4 +1,3 @@
-> 🥂 View all activated [pluggable ONNX models](https://github.com/QIN2DIM/hcaptcha-challenger/blob/main/src/objects.yaml)
 
 ## YOLOv5(ONNX)
 
@@ -35,3 +34,5 @@ The following table shows the speed statistics of solving for **specific labels*
 | [elephants drawn with leaves (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/36) | de-stylized | 294 |
 | [seaplane (base)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/39) | **/** | 294 |
 
+
+> 🥂 View all activated [pluggable ONNX models](https://github.com/QIN2DIM/hcaptcha-challenger/blob/main/src/objects.yaml)

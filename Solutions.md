@@ -1,4 +1,4 @@
-> You may be surprised by the lack of a `pass rate` in the following table, but if you have run the `hcaptcha-challenger` demo, you will see that it is almost impossible to fail a challenge, i.e. the `pass rates` for the various solutions provided by `hcaptcha-challenger` are almost close to THE ONE.
+> 🥂 View all activated [pluggable ONNX models](https://github.com/QIN2DIM/hcaptcha-challenger/blob/main/src/objects.yaml)
 
 ## YOLOv5(ONNX)
 
@@ -28,8 +28,10 @@ The following table shows the speed statistics of solving for **specific labels*
 | [airplane in the sky flying left (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/12) |    **/**     |   0.58   |
 | [airplanes in the sky that are flying to the right (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/27) | **/** | 0.58 |
 
-## ResNet-Minimize(ONNX)
+## ResNet Factory
+
 |                       challenge                       | filter | model_size(KB) |
 | :----------------------------------------------------------: | :----------: | :------: |
 | [elephants drawn with leaves (rainbow)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/36) | de-stylized | 294 |
 | [seaplane (base)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/39) | **/** | 294 |
+

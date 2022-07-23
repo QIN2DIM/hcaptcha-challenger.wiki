@@ -1,5 +1,5 @@
 
-## YOLOv5(ONNX)
+## YOLO(ONNX)
 
 The following table shows the average solving time of the `hCAPTCHA` challenge for 30 rounds (one round for every 9 challenge images) of mixed categories processed by onnx models of different sizes.
 

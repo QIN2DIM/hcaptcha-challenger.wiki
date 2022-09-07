@@ -9,14 +9,17 @@
    python main.py install --model=yolov6t
    ```
 
-   Alternatively, you can upgrade all pluggable ONNX models with the `upgrade` parameter. 
+   Alternatively, you can upgrade local assets-index with the `--upgrade` parameter. **You do not need to download all ONNX models from Releases in advance**, there is a "smart" mechanism that automatically pulls missing local models or automatically updates outdated local models based on the current challenges encountered. 
+
+   This mechanism maintains an `assets object` that records all types of challenges that the upstream challenger parent repository can handle. And your locally running program makes further logical judgments based on this object cache. 
+This file is valid for 24h after each update, or you can update it manually.
    
    ```bash
    # hcaptcha-challenger/src
    python main.py install --upgrade 
    ```
 
-   In hcaptcha-challenger, the pluggable ONNX models are single-task models, made from lightweight ResNet, named after assigned tasks, such as `seaplane` and `elephants drawn with leaves`, which you can see in the Releases of this project. 
+   In hcaptcha-challenger, the pluggable ONNX models are single-task models, made from lightweight ResNet, named after assigned tasks, such as `dog_shaped_cookie` and `smiling_dog`, which you can see in the Releases of this project. 
 
 2. You can run different yolo models by specifying the `model` parameter to compare the performance difference between them.
 

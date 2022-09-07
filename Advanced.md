@@ -25,7 +25,7 @@ This file is valid for 24h after each update, or you can update it manually.
 
    - Similarly, when the `model` parameter is not specified, the `yolov5s6` model is used by default.
 
-   - Note that you should use `install` to download the missing models before running the demo.
+   - Note that you should use `install` to download the missing (Large-size) models before running the demo.
 
    ```bash
    # hcaptcha-challenger/src

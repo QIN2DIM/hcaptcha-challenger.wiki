@@ -74,7 +74,7 @@ This file is valid for 24h after each update, or you can update it manually.
 <p align="center">
   <img width="45%" src="https://user-images.githubusercontent.com/62018067/190869740-078492ee-b966-4fdb-ab4b-75dd6c3af2f8.svg">
   <br>
-  <figcapton>Fig1. - Flow chat of ModelHub AssetsPuller.</figcapton>
+  <figcapton>Fig1. - Flow chart of ModelHub AssetsPuller.</figcapton>
 </p>
 
 1. **初始化阶段**，检查 objects.yaml，读取并注册登记在文件中且已存在在指定目录下的 ONNX 模型文件，并将整个 objects.yaml 内容转码、编排并缓存到内存中。

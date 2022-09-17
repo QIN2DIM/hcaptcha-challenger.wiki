@@ -1,3 +1,11 @@
+**menu**
+
+- [Scaffold Commands](#scaffold-commands)
+- [System Design](#system-design)
+
+## Scaffold Commands
+<span id="scaffold-commands"></span>
+
 1. You can download ONNX models of different sizes by specifying the `model` parameter in the `install` command.
 
    - Download `yolov5s6` by default when no parameters are specified. 
@@ -55,3 +63,14 @@ This file is valid for 24h after each update, or you can update it manually.
    ```bash
    # hcaptcha-challenger/src
    python main.py demo --lang=en  --target=discord --model=yolov6t
+
+## System Design
+<span id="system-design"></span>
+
+### Relayed Match Reflection
+
+<p align="center">
+  <img width="45%" src="https://user-images.githubusercontent.com/62018067/190869740-078492ee-b966-4fdb-ab4b-75dd6c3af2f8.svg">
+  <br>
+  <figcapton>Fig1. - Flow chat of ModelHub AssetsPuller.</figcapton>
+</p>

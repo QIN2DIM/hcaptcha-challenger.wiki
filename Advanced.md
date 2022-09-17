@@ -69,7 +69,7 @@ This file is valid for 24h after each update, or you can update it manually.
 
 ### Relayed Match Reflection
 
-使用延迟反射机制确保分布式网络的两端一致性。当前版本中，挑战者管理可插拔模型的流程如图 1 所示：
+使用延迟反射机制确保分布式网络的两端一致性。当前版本中，挑战者管理可插拔模型的大致流程如图 1 所示：
 
 <p align="center">
   <img width="45%" src="https://user-images.githubusercontent.com/62018067/190869740-078492ee-b966-4fdb-ab4b-75dd6c3af2f8.svg">

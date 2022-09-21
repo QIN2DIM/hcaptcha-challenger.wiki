@@ -83,4 +83,4 @@ This file is valid for 24h after each update, or you can update it manually.
 
 3. **两端一致性问题**，对于一开始就存在本地且被自然加载的模型，其持有一枚 `node_id`。`node_id` 标注了该模型的本地运行时版本，而在 `_assets` 本地缓存中纪录着远程仓库“最新的”模型的 `node_id`。模型注册时，若 `local_node_id != remote_node_id` 则视为该模型（同名文件）已更新，此时 puller 会自动下载对应的新版本模型，替换掉本地的旧模型文件。
 
-4. **AssetsPuller**, 全自动插拔管理器，其在“本地”缓存一个 `_assets `资源对象。`_assets` 纪录 modelhub 的摘要信息，包括模型下载链接，版本号，更新时间等。挑战者初始化时会自动创建这个资源对象，如果它已存在，这个重复的网络请求将被省略。`_assets` 通常有 24h 的有效时间，在这期间 puller 不会发起重复的网络请求，否则它将自动维护 _assets 的健康状态。此外，你可以通过 `python main.py install --upgrade` 命令手动刷新缓存。
+4. **AssetsPuller**, 全自动插拔管理器，其在“本地”缓存一个 `_assets `资源对象。`_assets` 纪录 modelhub 的摘要信息，包括模型下载链接，版本号，更新时间等。挑战者初始化时会自动创建这个资源对象，如果它已存在，这个重复的网络请求将被省略。`_assets` 通常有 2h 的有效时间，在这期间 puller 不会发起重复的网络请求，否则它将自动维护 _assets 的健康状态。此外，你可以通过 `python main.py install --upgrade` 命令手动刷新缓存。

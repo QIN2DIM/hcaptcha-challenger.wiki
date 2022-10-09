@@ -1,3 +1,4 @@
+> [PyPi tutorial (dev)](https://github.com/QIN2DIM/hcaptcha-challenger/issues/226)
 
 1. **Clone the project code in the way you like.**
 

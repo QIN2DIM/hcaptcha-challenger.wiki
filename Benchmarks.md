@@ -12,3 +12,8 @@
 |   `ResNetMini(horse_facing_to_the_left)`    |     1.0000     |    1.0000     |
 |   `ResNetMini(horse_facing_to_the_right)`   |     1.0000     |    1.0000     |
 |          `ResNetMini(female_lion)`          |     1.0000     |    0.9676     |
+
+## Memory Profiler
+![mprof-plot](https://github.com/QIN2DIM/hcaptcha-challenger/assets/62018067/d7959737-ec6b-4921-ab7a-035f027ed309)
+
+![mprof-plot-flame](https://github.com/QIN2DIM/hcaptcha-challenger/assets/62018067/3a32e1a9-82f8-4baf-a2bb-25fa29f2b2eb)

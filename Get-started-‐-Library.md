@@ -7,11 +7,15 @@ pip insatll -U pip
 pip install -U hcaptcha-challenger
 ```
 
+A small number of test samples are prepared in the [project examples](https://github.com/QIN2DIM/hcaptcha-challenger/tree/main/examples), you can learn the component API of hcaptcha_challenger by running them.
+
+```bash
+git clone https://github.com/QIN2DIM/hcaptcha-challenger.git
+```
+
 ## Usage
 
 Once installed, you can `import` hcaptcha_challenger in a Python script, and call any of the 2 AI components (`Classifier`, `AreaSelector`).
-
-A small number of test samples are prepared in the [project examples](https://github.com/QIN2DIM/hcaptcha-challenger/tree/main/examples), you can learn the component API of hcaptcha_challenger by running them.
 
 ### Example: BinaryClassifier
 - https://github.com/QIN2DIM/hcaptcha-challenger/blob/main/examples/demo_classify.py

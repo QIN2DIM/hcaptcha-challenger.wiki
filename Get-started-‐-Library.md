@@ -1,10 +1,23 @@
 > [PyPI tutorial](https://pypi.org/project/hcaptcha-challenger/)
 
+## Intro
+
+Note that you can access best practice examples for the hcaptcha-challenger in [`examples/`](https://github.com/QIN2DIM/hcaptcha-challenger/tree/main/examples). Please keep an eye on the examples, the wiki documentation may be out of date.
+
+1. where [demo_normal_playwright.py](https://github.com/QIN2DIM/hcaptcha-challenger/blob/main/examples/demo_normal_playwright.py) and [demo_undetected_playwright.py](https://github.com/QIN2DIM/hcaptcha-challenger/blob/main/examples/demo_undetected_playwright.py) describe how to integrate hcaptcha-challenger in a Playwright context.
+
+2. The model provided by hcaptcha-challenger can determine the object to be handle by itself based on the challenge prompt.
+
+**Ability to handle all types of challenges that hCaptcha currently has**, including and not limited to:
+- ALL image classification tasks (e.g. containing X, the largest/smallest animal or Anything)
+- Please click on the X (e.g. appears only once, animal head or Anything)
+- Please draw a bounding box around the X
+
 ## Installation
 
 ```bash
 pip insatll -U pip
-pip install -U hcaptcha-challenger
+pip install -U hcaptcha-challenger[playwright]
 ```
 
 A small number of test samples are prepared in the [project examples](https://github.com/QIN2DIM/hcaptcha-challenger/tree/main/examples), you can learn the component API of hcaptcha_challenger by running them.
@@ -16,10 +29,6 @@ git clone https://github.com/QIN2DIM/hcaptcha-challenger.git
 ## Usage
 
 Once installed, you can `import` hcaptcha_challenger in a Python script, and call any of the 2 AI components (`Classifier`, `AreaSelector`).
-
-Note that you can access best practice examples for this project in [`examples/`](https://github.com/QIN2DIM/hcaptcha-challenger/tree/main/examples).
-
-where [demo_normal_playwright.py](https://github.com/QIN2DIM/hcaptcha-challenger/blob/main/examples/demo_normal_playwright.py) and [demo_undetected_playwright.py](https://github.com/QIN2DIM/hcaptcha-challenger/blob/main/examples/demo_undetected_playwright.py) describe how to integrate hcaptcha-challenger in a Playwright context.
 
 ### Example: Run with Playwright
 

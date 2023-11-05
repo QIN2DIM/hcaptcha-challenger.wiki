@@ -17,6 +17,9 @@ git clone https://github.com/QIN2DIM/hcaptcha-challenger.git
 
 Once installed, you can `import` hcaptcha_challenger in a Python script, and call any of the 2 AI components (`Classifier`, `AreaSelector`).
 
+Note that you can access best practice examples for this project in [`examples/`](https://github.com/QIN2DIM/hcaptcha-challenger/tree/main/examples).
+
+where [demo_normal_playwright.py](https://github.com/QIN2DIM/hcaptcha-challenger/blob/main/examples/demo_normal_playwright.py) and [demo_undetected_playwright.py](https://github.com/QIN2DIM/hcaptcha-challenger/blob/main/examples/demo_undetected_playwright.py) describe how to integrate hcaptcha-challenger in a Playwright context.
 
 ### Example: Run with Playwright
 

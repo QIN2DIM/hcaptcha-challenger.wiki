@@ -88,7 +88,9 @@ if __name__ == "__main__":
 
 ```
 
-### Example: BinaryClassifier
+### Example: self-supervised BinaryClassifier
+
+Fully automated splitting of prompts. solving image binary classification challenges that exist today and may be updated in the future.
 
 - https://github.com/QIN2DIM/hcaptcha-challenger/blob/main/examples/demo_classifier_self_supervised.py
 

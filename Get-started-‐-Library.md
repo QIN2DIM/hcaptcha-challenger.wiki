@@ -6,10 +6,10 @@
 
 1. where [demo_normal_playwright.py](https://github.com/QIN2DIM/hcaptcha-challenger/blob/main/examples/demo_normal_playwright.py) and [demo_undetected_playwright.py](https://github.com/QIN2DIM/hcaptcha-challenger/blob/main/examples/demo_undetected_playwright.py) describe how to integrate hcaptcha-challenger in a Playwright context.
 
-2. The model provided by hcaptcha-challenger can autonomously determine the object to be handled based on the challenge prompt.
+2. The model provided by `hcaptcha-challenger` can autonomously determine the object to be handled based on the challenge prompt.
 
 >[!IMPORTANT]
->**hcaptcha-challenger currently stocks models that can handle all types of hCaptcha challenges.** Including and not limited to:
+>**`hcaptcha-challenger` currently stocks models that can handle all types of hCaptcha challenges.** Including and not limited to:
 
 | Challenge Type                          | Pluggable Resource                                           |
 | --------------------------------------- | ------------------------------------------------------------ |

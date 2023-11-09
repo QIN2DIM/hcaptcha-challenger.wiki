@@ -36,7 +36,7 @@ where [demo_normal_playwright.py](https://github.com/QIN2DIM/hcaptcha-challenger
 
 The model provided by `hcaptcha-challenger` can autonomously determine the object to be handled based on the challenge prompt.
 
-Once installed, you can `import` hcaptcha_challenger in a Python script, and call any of the 2 AI components (`Classifier`, `AreaSelector`).
+Once installed, you can `import` hcaptcha_challenger in a Python script, and call any of the AI components.
 
 ### Example: Run with Playwright
 

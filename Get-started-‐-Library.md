@@ -9,7 +9,7 @@
 2. The model provided by hcaptcha-challenger can autonomously determine the object to be handled based on the challenge prompt.
 
 >[!IMPORTANT]
->**Ability to handle all types of challenges that hCaptcha currently has**, including and not limited to:
+>**hcaptcha-challenger currently stocks models that can handle all types of hCaptcha challenges. ** Including and not limited to:
 
 | Challenge Type                          | Pluggable Resource                                           |
 | --------------------------------------- | ------------------------------------------------------------ |

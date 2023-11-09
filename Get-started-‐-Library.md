@@ -1,19 +1,26 @@
-> [PyPI tutorial](https://pypi.org/project/hcaptcha-challenger/)
-
 ## Intro
 
-Note that you can access best practice examples for the hcaptcha-challenger in [`examples/`](https://github.com/QIN2DIM/hcaptcha-challenger/tree/main/examples). Please keep an eye on the examples, the wiki documentation may be out of date.
+>[!warning]
+>You can access best practice examples for the hcaptcha-challenger in [`examples/`](https://github.com/QIN2DIM/hcaptcha-challenger/tree/main/examples). 
+>Please keep an eye on the examples, the wiki documentation may be out of date.
 
 1. where [demo_normal_playwright.py](https://github.com/QIN2DIM/hcaptcha-challenger/blob/main/examples/demo_normal_playwright.py) and [demo_undetected_playwright.py](https://github.com/QIN2DIM/hcaptcha-challenger/blob/main/examples/demo_undetected_playwright.py) describe how to integrate hcaptcha-challenger in a Playwright context.
 
-2. The model provided by hcaptcha-challenger can determine the object to be handle by itself based on the challenge prompt.
+2. The model provided by hcaptcha-challenger can autonomously determine the object to be handled based on the challenge prompt.
 
-**Ability to handle all types of challenges that hCaptcha currently has**, including and not limited to:
-- ALL image classification tasks (e.g. containing X, the largest/smallest animal or Anything)
-- Please click on the X (e.g. appears only once, animal head or Anything)
-- Please draw a bounding box around the X
+>[!IMPORTANT]
+>**Ability to handle all types of challenges that hCaptcha currently has**, including and not limited to:
+
+| Challenge Type                          | Pluggable Resource                                           |
+| --------------------------------------- | ------------------------------------------------------------ |
+| `image_label_binary`                    | [#challenge](https://github.com/QIN2DIM/hcaptcha-challenger/issues?q=label%3A"🔥+challenge"+), [the largest animal](https://github.com/QIN2DIM/hcaptcha-challenger/issues/881), [the smallest animal](https://github.com/QIN2DIM/hcaptcha-challenger/issues/826), [warmer object](https://github.com/QIN2DIM/hcaptcha-challenger/issues/914)... |
+| `image_label_area_select: point`        | [#Please click on the X](https://github.com/QIN2DIM/hcaptcha-challenger/issues/588),  [animal head](https://github.com/QIN2DIM/hcaptcha-challenger/issues?q=is%3Aissue+animal+head), [appears only once](https://github.com/QIN2DIM/hcaptcha-challenger/issues/752) |
+| `image_label_area_select: bounding box` | [#Please draw a bounding box around the X](https://github.com/QIN2DIM/hcaptcha-challenger/issues/592) |
+| `image_label_multiple_choice`           | [#Select the most accurate description of X](https://github.com/QIN2DIM/hcaptcha-challenger/issues/917) |
 
 ## Installation
+
+[PyPI tutorial](https://pypi.org/project/hcaptcha-challenger/)
 
 ```bash
 pip insatll -U pip

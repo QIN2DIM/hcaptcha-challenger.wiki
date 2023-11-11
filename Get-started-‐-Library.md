@@ -6,7 +6,7 @@
 | Challenge Type                          | Pluggable Resource                                           |
 | --------------------------------------- | ------------------------------------------------------------ |
 | `image_label_binary`                    | [#challenge](https://github.com/QIN2DIM/hcaptcha-challenger/issues?q=label%3A"🔥+challenge"+), [the largest animal](https://github.com/QIN2DIM/hcaptcha-challenger/issues/881), [the smallest animal](https://github.com/QIN2DIM/hcaptcha-challenger/issues/826), [warmer object](https://github.com/QIN2DIM/hcaptcha-challenger/issues/914) |
-| `image_label_area_select: point`        | [#Please click on the X](https://github.com/QIN2DIM/hcaptcha-challenger/issues/588),  [animal head](https://github.com/QIN2DIM/hcaptcha-challenger/issues?q=is%3Aissue+animal+head), [appears only once](https://github.com/QIN2DIM/hcaptcha-challenger/issues/752) |
+| `image_label_area_select: point`        | [#Please click on the X](https://github.com/QIN2DIM/hcaptcha-challenger/issues/588),  [animal head](https://github.com/QIN2DIM/hcaptcha-challenger/issues?q=is%3Aissue+animal+head), [appears only once](https://github.com/QIN2DIM/hcaptcha-challenger/issues/752), [star with a texture of bricks](https://github.com/QIN2DIM/hcaptcha-challenger/issues?q=is%3Aissue+star+with+a+texture+of+bricks) |
 | `image_label_area_select: bounding box` | [#Please draw a bounding box around the X](https://github.com/QIN2DIM/hcaptcha-challenger/issues/592) |
 | `image_label_multiple_choice`           | [#Select the most accurate description of X](https://github.com/QIN2DIM/hcaptcha-challenger/issues/917) |
 
